@@ -6,9 +6,10 @@
 
 >   Find all Library records - show title and creator/
 
-    SELECT  * WHERE {
-    ?object rdf:type ecrm:E84_Information_Carrier.
-    ?object am:creator ?creator.
-    ?object ecrm:P102_has_title/rdf:value ?title .
-    }
-    limit 100
+PREFIX rdf:<http://www.w3.org/1999/02/22-rdf-syntax-ns#>  PREFIX dc:<http://purl.org/dc/elements/1.1/>  PREFIX ecrm:<http://erlangen-crm.org/current/>  
+SELECT  * WHERE {
+?object rdf:type ecrm:E84_Information_Carrier.
+?object dc:creator ?creator.
+?object dc:title ?title .
+}
+limit 100
