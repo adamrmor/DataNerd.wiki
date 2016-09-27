@@ -1,0 +1,1 @@
+![Auckland Museum](http://www.aucklandnz.com/images/uploads/gallery_images/conventions-auckland-museum-logo-squared.jpg).
